@@ -1,0 +1,23 @@
+spring:
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+    format:
+      date: yyyy-MM-dd
+      date-time: yyyy-MM-dd HH:mm:ss
+  application:
+    name: testService
+  jackson:
+    date-format: yyyy-MM-dd
+    time-zone: Asia/Shanghai
+#  security:
+#    user:
+#      name: user
+#      password: 123456
+#      roles: ADMIN, USER
+#  cloud:
+#    nacos:
+#      discovery:
+#        server-addr: 127.0.0.1:8080
+server:
+  port: 8081
